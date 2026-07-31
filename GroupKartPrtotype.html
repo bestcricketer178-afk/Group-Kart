@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Group Cart — Split the Bill, Not the Friendship</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F7F4EA;
+    --paper-dark:#EDE6D3;
+    --ink:#20281F;
+    --ink-soft:#5B6656;
+    --line:#D9D0B8;
+    --teal:#2F7A6F;
+    --indigo:#4A5FC1;
+    --plum:#8A4B8F;
+    --mustard:#C98A12;
+    --red:#B23B32;
+    --slate:#516073;
+  }
+  *{box-sizing:border-box;}
+  html,body{height:100%;}
+  body{
+    background:var(--ink);
+    background-image:
+      radial-gradient(circle at 20% 20%, rgba(255,255,255,0.03), transparent 40%),
+      radial-gradient(circle at 80% 80%, rgba(255,255,255,0.03), transparent 40%);
+    font-family:'Outfit',system-ui,sans-serif;
+    color:var(--ink);
+    -webkit-font-smoothing:antialiased;
+  }
+  .mono{font-family:'Space Mono',monospace;}
+  .paper{background:var(--paper);}
+  .paper-dark{background:var(--paper-dark);}
+  .ink{color:var(--ink);}
+  .ink-soft{color:var(--ink-soft);}
+</style>
+</head>
+<body>
+  <div class="min-h-screen flex items-center justify-center p-6">
+    <div class="w-full max-w-6xl rounded-[2rem] border border-white/10 bg-white/90 shadow-2xl overflow-hidden">
+      <section class="grid lg:grid-cols-2">
+        <div class="p-8 lg:p-12 bg-[linear-gradient(135deg,var(--paper),var(--paper-dark))]">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-12 h-12 rounded-2xl bg-[var(--teal)] text-white flex items-center justify-center text-2xl font-black">G</div>
+            <div>
+              <p class="text-sm uppercase tracking-[0.35em] text-[var(--slate)]">GroupKart</p>
+              <h1 class="text-3xl font-black text-[var(--ink)]">Shared cart, zero chaos</h1>
+            </div>
+          </div>
+          <p class="text-lg text-[var(--ink-soft)] mb-8">A shared web cart where multiple friends or roommates can add items to a single order from their own phones simultaneously before one person checks out.</p>
+          <div class="grid sm:grid-cols-3 gap-3 mb-8">
+            <div class="rounded-2xl border border-[var(--line)] bg-white/70 p-4">
+              <p class="text-2xl font-black text-[var(--teal)]">4</p>
+              <p class="text-sm text-[var(--ink-soft)]">Friends</p>
+            </div>
+            <div class="rounded-2xl border border-[var(--line)] bg-white/70 p-4">
+              <p class="text-2xl font-black text-[var(--indigo)]">1</p>
+              <p class="text-sm text-[var(--ink-soft)]">Shared cart</p>
+            </div>
+            <div class="rounded-2xl border border-[var(--line)] bg-white/70 p-4">
+              <p class="text-2xl font-black text-[var(--mustard)]">0</p>
+              <p class="text-sm text-[var(--ink-soft)]">Confusion</p>
+            </div>
+          </div>
+          <div class="rounded-3xl border border-[var(--line)] bg-white/80 p-6">
+            <p class="text-sm uppercase tracking-[0.3em] text-[var(--slate)] mb-2">How it works</p>
+            <ul class="space-y-3 text-[var(--ink-soft)]">
+              <li>• Everyone joins the same cart link.</li>
+              <li>• Each person adds what they need in real time.</li>
+              <li>• One checkout finalizes the whole order.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="p-8 lg:p-12 bg-[var(--ink)] text-white">
+          <p class="text-sm uppercase tracking-[0.35em] text-white/60 mb-3">Live cart preview</p>
+          <h2 class="text-3xl font-black mb-4">Your room order</h2>
+          <div class="rounded-3xl border border-white/10 bg-white/10 p-5 backdrop-blur">
+            <div class="flex items-center justify-between mb-4">
+              <span class="text-lg font-semibold">Groceries</span>
+              <span class="px-3 py-1 rounded-full bg-[var(--teal)] text-sm">Shared</span>
+            </div>
+            <div class="space-y-3 text-sm text-white/80">
+              <div class="flex justify-between border-b border-white/10 pb-2"><span>Milk</span><span>2</span></div>
+              <div class="flex justify-between border-b border-white/10 pb-2"><span>Eggs</span><span>1</span></div>
+              <div class="flex justify-between border-b border-white/10 pb-2"><span>Instant noodles</span><span>4</span></div>
+              <div class="flex justify-between"><span>Total</span><span class="font-black text-white">$18.40</span></div>
+            </div>
+          </div>
+          <div class="mt-6 flex gap-3">
+            <button class="flex-1 rounded-2xl bg-[var(--teal)] px-4 py-3 font-semibold">Add item</button>
+            <button class="flex-1 rounded-2xl border border-white/20 px-4 py-3 font-semibold">Checkout</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+</body>
+</html>
